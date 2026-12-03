@@ -42,9 +42,11 @@ Dried blood started as `#813B35`, which measures 2.61:1 on black and cannot be r
 2. **The Cell**
 3. **The Lamp**
 4. **ΠΡΑΫΣ** — the word
+5. **Anastasis** — the Resurrection fresco in the parekklesion of the Chora Church, Constantinople, about 1315–1321
+6. **Pantocrator** — the sixth-century icon of Christ at Saint Catherine's Monastery, Sinai
 
-All four were made for this theme by Parker Brown with ChatGPT in October 2026, then graded onto the palette's black at 3840×2160. The originals and the exact grade are in [`art/`](art/).
+The first four were made for this theme by Parker Brown with ChatGPT in October 2026. The last two are photographs of Byzantine works, both in the public domain, from Wikimedia Commons. All six are graded onto the palette's black at 3840×2160; the originals and the exact grade are in [`art/`](art/).
 
 ## License
 
-MIT, covering the theme and its wallpapers. See [`LICENSE`](LICENSE).
+MIT, covering the theme and wallpapers 1–4. See [`LICENSE`](LICENSE). Wallpapers 5 and 6 are public domain; their sources are in [`art/README.md`](art/README.md).
