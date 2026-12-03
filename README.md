@@ -38,12 +38,20 @@ Dried blood started as `#813B35`, which measures 2.61:1 on black and cannot be r
 
 ## Backgrounds
 
-1. **The Meek Warrior** — the primary
-2. **The Cell**
-3. **The Lamp**
-4. **ΠΡΑΫΣ** — the word
-5. **Anastasis** — the Resurrection fresco in the parekklesion of the Chora Church, Constantinople, about 1315–1321
-6. **Pantocrator** — the sixth-century icon of Christ at Saint Catherine's Monastery, Sinai
+<table>
+<tr>
+<td width="50%" align="center"><a href="backgrounds/1-the-meek-warrior.webp"><img src="backgrounds/1-the-meek-warrior.webp" alt="The Meek Warrior"></a><br><b>1 · The Meek Warrior</b><br>the primary</td>
+<td width="50%" align="center"><a href="backgrounds/2-the-cell.webp"><img src="backgrounds/2-the-cell.webp" alt="The Cell"></a><br><b>2 · The Cell</b></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="backgrounds/3-the-lamp.webp"><img src="backgrounds/3-the-lamp.webp" alt="The Lamp"></a><br><b>3 · The Lamp</b></td>
+<td width="50%" align="center"><a href="backgrounds/4-praus.webp"><img src="backgrounds/4-praus.webp" alt="ΠΡΑΫΣ"></a><br><b>4 · ΠΡΑΫΣ</b><br>the word</td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="backgrounds/5-anastasis.webp"><img src="backgrounds/5-anastasis.webp" alt="Anastasis"></a><br><b>5 · Anastasis</b><br>the Resurrection fresco, Chora Church, Constantinople, about 1315–1321</td>
+<td width="50%" align="center"><a href="backgrounds/6-pantocrator.webp"><img src="backgrounds/6-pantocrator.webp" alt="Pantocrator"></a><br><b>6 · Pantocrator</b><br>sixth-century icon of Christ, Saint Catherine's Monastery, Sinai</td>
+</tr>
+</table>
 
 The first four were made for this theme by Parker Brown with ChatGPT in October 2026. The last two are photographs of Byzantine works, both in the public domain, from Wikimedia Commons. All six are graded onto the palette's black at 3840×2160; the originals and the exact grade are in [`art/`](art/).
 
