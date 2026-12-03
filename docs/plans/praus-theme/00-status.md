@@ -79,6 +79,20 @@ How the nine decisions on the plan page landed:
   and the next six-hourly catalog build; check https://themes.omarchy.org before calling it listed.
 - Local: `omarchy-theme-list` shows Praus; it is the current theme.
 
+## Two Byzantine wallpapers (2026-12-03)
+
+- Added `5-anastasis.webp` (Chora Church fresco) and `6-pantocrator.webp` (Sinai icon), both
+  public domain from Wikimedia Commons; sources, hashes and the reproducible grade in
+  `art/README.md`. Anastasis lands at 25.8% mean luma, far above the set's 2–7%: Parker's call
+  to make if it is too bright behind terminals.
+- The registry entry names the repository, not a commit, so a push is the update. `/recheck` on
+  the submission issue (#122) passed with no warnings: 6 backgrounds, 2.5 MB, 20 files.
+- The registry pull request (#123) is still open, unmerged since 2026-10-16. The registry's last
+  merge was 2026-09-24 with about 90 pull requests waiting, so the listing waits on the
+  maintainers, not on us.
+- Not eligible for `aorumbayev/awesome-omarchy` yet: its checks require 5+ stars and Praus has
+  none. Topics `byzantine` and `icons` added to the repository for discovery.
+
 ## Unpublished on purpose (`.gitignore`)
 
 `_local/` (retired art, scratch tools), `bin/` (the rig: scripts draw a registry warning),
