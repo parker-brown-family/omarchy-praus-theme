@@ -61,7 +61,10 @@ How the nine decisions on the plan page landed:
 - Terminal Delight reads palettes only at window start; its session state was pushed to `praus`
   (outer and all panes) across one window restart. Backup:
   `~/.config/terminal-delight/sessions/1.toml.bak-2026-10-15-praus-pushdown`.
-- `preview.png` comes from `bin/shoot-terminals` (local, untracked): the scene composed in a 16:9
+- `preview.png` is, since 2026-12-10, a plain desktop shot of the art under the bar, because
+  theme listings (the Omarchy roundup email among them) show it as the card and the terminal shot
+  read as mud there. The terminal shot is `screenshots/desktop-terminals.png`, from
+  `bin/shoot-terminals` (local, untracked): the scene composed in a 16:9
   band of the laptop panel, btop on preset 2 so no process list or username is photographed. Its
   first run spawned the panes onto the portrait monitor's workspace (follow-mouse focus); the
   shot was correct, and the rig now warps the pointer onto the shot monitor before spawning.

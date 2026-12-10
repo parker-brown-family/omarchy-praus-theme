@@ -6,7 +6,9 @@
 
 An Omarchy theme for the Eastern warrior-monk: Vantablack's black, olive cloth, linen text, and a little bronze.
 
-![Praus on a desktop: system information, the palette preview and btop over The Meek Warrior](preview.png)
+![Praus: the bar over The Meek Warrior, a hooded monk with a spear and censer in a stone corridor](preview.png)
+
+![Praus on a desktop: system information, the palette preview and btop over The Meek Warrior](screenshots/desktop-terminals.png)
 
 ## Install
 
